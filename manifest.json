@@ -1,0 +1,25 @@
+{
+  "name": "Price List MPM Parts",
+  "short_name": "MPM Parts",
+  "description": "Katalog harga suku cadang MPM Parts",
+  "start_url": "/price-list-mpm/",
+  "scope": "/price-list-mpm/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#10142b",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/price-list-mpm/launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/price-list-mpm/launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
